@@ -4,6 +4,9 @@
 
 
 ---
+<!-- ======================================================== -->
+<!--                       ABOUT ME                           -->
+<!-- ======================================================== -->
 
 ### What I Do
 
@@ -12,6 +15,9 @@
 - Passionate about **development, automation, and artificial intelligence**, and always exploring new tools to make workflows smarter.
 
 ---
+<!-- ======================================================== -->
+<!--                       TECH STACK                         -->
+<!-- ======================================================== -->
 
 ### Tech Stack
 
@@ -31,9 +37,19 @@
 
 ---
 
+<!-- ========================= -->
+<!--       PROJECTS SECTION    -->
+<!-- ========================= -->
 
+<h1><i>Portfolio</i></h1>
+<p>
+<i>Projects demonstrating expertise in Power BI, Python, and SQL via interactive dashboards, detailed reports, and data-driven solutions that generate meaningful business insights.</i>
+</p>
+<br>
 
-
+<!-- ========================= -->
+<!--    CATEGORY: POWER BI     -->
+<!-- ========================= -->
 
 
 ## Power BI
@@ -52,7 +68,9 @@
   </tr>
 </table>
 
-
+<!-- ========================= -->
+<!--    CATEGORY: WEB APPS   -->
+<!-- ========================= -->
 
 ## Web Apps
 <table>
@@ -80,7 +98,7 @@
       </a>
     </td>
     <td>
-      <b><a href="https://github.com/Shrayashree-Mitra/QueryMind-Natural-Language-to-SQL-generator">AI Astrology Reader (Streamlit + Gemini)</a></b>QueryMind: Natural Language to SQL Generator</a></b>
+      <b><a href="https://github.com/Shrayashree-Mitra/QueryMind-Natural-Language-to-SQL-generator">QueryMind: Natural Language to SQL Generator</a></b>
       <br><br>
       <br><br>
         A Streamlit app that turns plain-English questions into ready-to-run SQL queries based on your own database schema. Paste any schema format, ask a question, and Llama 3.1 70B (via the NVIDIA API) writes the query. It only generates SQL and never touches your database, so you stay in control of what runs.
