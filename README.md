@@ -36,16 +36,6 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
 ## Power BI
 <table>
   <tr>
@@ -61,3 +51,23 @@
     </td>
   </tr>
 </table>
+
+
+
+## Web App
+<table>
+  <tr>
+    <td width="35%">
+      <a href="https://github.com/Shrayashree-Mitra/streamlit_AI_Astro_app">
+        <img src="https://raw.githubusercontent.com/Shrayashree-Mitra/streamlit_AI_Astro_app/main/coverimage.jpeg" width="100%">
+      </a>
+    </td>
+    <td>
+      <b><a href="https://github.com/Shrayashree-Mitra/streamlit_AI_Astro_app">AI Astrology Reader (Streamlit + Gemini)</a></b>
+      <br><br>
+      <br><br>
+       A Streamlit web app that turns a user's birth details into a personalised 800-word astrology report using Google Gemini AI. The zodiac sign is calculated in Python, and a structured prompt keeps every report consistent, covering personality, career, love, wealth, health, horoscopes and lucky picks.
+    </td>
+  </tr>
+</table>
+
