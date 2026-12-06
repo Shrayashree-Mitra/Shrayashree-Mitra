@@ -54,7 +54,7 @@
 
 
 
-## Web App
+## Web Apps
 <table>
   <tr>
     <td width="35%">
@@ -71,3 +71,19 @@
   </tr>
 </table>
 
+
+<table>
+  <tr>
+    <td width="35%">
+      <a href="https://github.com/Shrayashree-Mitra/QueryMind-Natural-Language-to-SQL-generator">
+        <img src="https://raw.githubusercontent.com/Shrayashree-Mitra/QueryMind-Natural-Language-to-SQL-generator/main/coverimage1.jpeg" width="100%">
+      </a>
+    </td>
+    <td>
+      <b><a href="https://github.com/Shrayashree-Mitra/QueryMind-Natural-Language-to-SQL-generator">AI Astrology Reader (Streamlit + Gemini)</a></b>QueryMind: Natural Language to SQL Generator</a></b>
+      <br><br>
+      <br><br>
+        A Streamlit app that turns plain-English questions into ready-to-run SQL queries based on your own database schema. Paste any schema format, ask a question, and Llama 3.1 70B (via the NVIDIA API) writes the query. It only generates SQL and never touches your database, so you stay in control of what runs.
+    </td>
+  </tr>
+</table>
